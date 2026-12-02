@@ -1,5 +1,5 @@
 ## \<About Me>
-I'm a third year BSc Honors student at the University of Alberta. I'm interested in (x) and (y), along with some elements of design as a digital artist myself. 
+I'm a third year BSc Honors student at the University of Alberta. I actually have over 12 years of experience being a student
 
 ## <What I'm up to>
 <ul>
